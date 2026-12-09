@@ -1,0 +1,2 @@
+Versión inicial del proyecto
+
