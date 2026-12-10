@@ -57,11 +57,13 @@
             <Button
                 Text="Calcular"
                 BackgroundColor="BlueViolet"
-                TextColor="White"/>
+                TextColor="White"
+                Command="{Binding CalcularCommand}"/>
             <Button
                 Text="Limpiar"
                 BackgroundColor="BlueViolet"
-                TextColor="White"/>
+                TextColor="White"
+                Command="{Binding LimpiarCommand}"/>
         </HorizontalStackLayout>
         <Border
             
