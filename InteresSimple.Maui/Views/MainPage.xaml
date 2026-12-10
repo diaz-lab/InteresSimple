@@ -26,7 +26,8 @@
                 <Entry
                     Grid.Column="1"
                     Grid.Row="0"
-                    Background="Gray"/>
+                    Background="Gray"
+                    Text="{Binding Path=Capital}"/>
                 <Label
                     Grid.Column="0"
                     Grid.Row="1"
@@ -35,7 +36,8 @@
                 <Entry
                     Grid.Column="1"
                     Grid.Row="1"
-                    BackgroundColor="Gray"/>
+                    BackgroundColor="Gray"
+                    Text="{Binding Path=Tasa}"/>
                 <Label
                     Grid.Column="0"
                     Grid.Row="2"
@@ -44,7 +46,8 @@
                 <Entry
                     Grid.Column="1"
                     Grid.Row="2"
-                    BackgroundColor="Gray"/>
+                    BackgroundColor="Gray"
+                    Text="{Binding Path=Tiempo}"/>
             </Grid>
         </Border>
         <HorizontalStackLayout
@@ -63,7 +66,7 @@
                 Text="Limpiar"
                 BackgroundColor="BlueViolet"
                 TextColor="White"
-                Command="{Binding LimpiarCommand}"/>
+                Clicked="Limpiar_Clicked"/>
         </HorizontalStackLayout>
         <Border
             
@@ -76,7 +79,7 @@
                     Text="Importe del interes anual: "
                     TextColor="Black"/>
                 <Label
-                    Text="$6.000.00"
+                    Text="{Binding Path=Interes}"
                     TextColor="Black"
                     HorizontalOptions="Center"
                     Padding="6"/>
@@ -84,7 +87,7 @@
                     Text="Importe del pretamo al final del periodo"
                     TextColor="Black"/>
                 <Label
-                    Text="$16.000.00"
+                    Text="{Binding Path=ImporteTotal}"
                     TextColor="Black"
                     HorizontalOptions="Center"
                     Padding="6"/>
